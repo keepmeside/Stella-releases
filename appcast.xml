@@ -2,5 +2,22 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <title>Stella</title>
+        <item>
+            <title>10.39.1</title>
+            <pubDate>Sun, 06 Dec 2026 04:51:57 +0700</pubDate>
+            <sparkle:fullReleaseNotesLink>https://github.com/keepmeside/Stella-releases/releases/tag/v10.39.1</sparkle:fullReleaseNotesLink>
+            <sparkle:version>103901</sparkle:version>
+            <sparkle:shortVersionString>10.39.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[# Stella 10.39.1
+
+## 10.39.1 - 2026-12-06
+
+- Stella now updates itself on macOS: it checks for new versions and installs them from the public Stella releases page (github.com/keepmeside/Stella-releases), and every update is checked against Stella's update signature. Install this version once by hand; later versions arrive automatically.
+
+]]></description>
+            <enclosure url="https://github.com/keepmeside/Stella-releases/releases/download/v10.39.1/Stella-10.39.1-macos-arm64.dmg" length="256697313" type="application/octet-stream" sparkle:edSignature="6MdI/mbP/0x94oNyZBiszRi1eLMw/EAwOyMu4qMsYNd3ksDdzyP6+YTNL7UntrkTBwnIPz6WWGyO0xsZ2DH/CA=="/>
+        </item>
     </channel>
 </rss>
